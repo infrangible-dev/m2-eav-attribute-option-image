@@ -38,7 +38,7 @@ class OutputTest extends TestCase
         $renderer = $this->createMock(Renderer::class);
         $renderer->expects($this->once())->method('render')->with([7 => 'Cotton', 8 => 'Silk'])->willReturn('images');
 
-        $this->assertSame('images', $this->getResult($source, $renderer));
+        $this->assertSame('images', $this->getPluginResult($source, $renderer));
     }
 
     /**
@@ -51,7 +51,7 @@ class OutputTest extends TestCase
         $renderer = $this->createMock(Renderer::class);
         $renderer->expects($this->once())->method('render')->with([])->willReturn(null);
 
-        $this->assertSame('text', $this->getResult($this->createStub(AbstractSource::class), $renderer));
+        $this->assertSame('text', $this->getPluginResult($this->createStub(AbstractSource::class), $renderer));
     }
 
     /**
@@ -62,7 +62,7 @@ class OutputTest extends TestCase
      *
      * @return mixed
      */
-    private function getResult(AbstractSource $source, Renderer $renderer): mixed
+    private function getPluginResult(AbstractSource $source, Renderer $renderer): mixed
     {
         $attribute = $this->createStub(AbstractAttribute::class);
         $attribute->method('usesSource')->willReturn(true);
