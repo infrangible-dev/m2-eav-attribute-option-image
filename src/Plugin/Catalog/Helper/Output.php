@@ -44,6 +44,7 @@ class Output
      * @param mixed $attributeName
      *
      * @return mixed
+     * @noinspection PhpUnusedParameterInspection
      */
     public function afterProductAttribute(
         \Magento\Catalog\Helper\Output $subject,

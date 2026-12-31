@@ -19,7 +19,8 @@ $widget = [
     'Infrangible_EavAttributeOptionImage/js/option-images' => ['uploadUrl' => $block->getUploadUrl()]
 ];
 ?>
-<fieldset class="admin__fieldset fieldset" data-mage-init="<?= $escaper->escapeHtmlAttr((string)json_encode($widget)) ?>">
+<fieldset class="admin__fieldset fieldset"
+          data-mage-init="<?= $escaper->escapeHtmlAttr((string)json_encode($widget)) ?>">
     <legend class="legend"><span><?= $escaper->escapeHtml(__('Option Images')) ?></span></legend><br>
     <p>
         <?= $escaper->escapeHtml(
