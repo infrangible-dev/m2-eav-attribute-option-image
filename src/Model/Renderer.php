@@ -54,17 +54,22 @@ class Renderer
             return null;
         }
 
-        $html = [];
+        $html = '';
+        $separator = '';
 
         foreach ($texts as $optionId => $text) {
-            $html[] = sprintf(
+            $hasImage = array_key_exists($optionId, $images);
+
+            $html .= $separator . sprintf(
                 '<span class="attribute-option">%s</span>',
-                array_key_exists($optionId, $images) ? $this->renderImage($images[ $optionId ], $text) :
-                    $this->escape($text)
+                $hasImage ? $this->renderImage($images[ $optionId ], $text) : $this->escape($text)
             );
+
+            // like Magento, a comma follows every text
+            $separator = $hasImage && ! $this->helper->isShowingText() ? ' ' : ', ';
         }
 
-        return implode(' ', $html);
+        return $html;
     }
 
     /**

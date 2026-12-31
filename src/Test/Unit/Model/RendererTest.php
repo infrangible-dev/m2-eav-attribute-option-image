@@ -64,6 +64,26 @@ class RendererTest extends TestCase
     }
 
     /**
+     * Texts are separated with commas, images without text are not.
+     *
+     * @return void
+     */
+    public function testSeparators(): void
+    {
+        $images = [7 => ['path' => 'a.png', 'width' => 20, 'height' => 10]];
+        $texts = [7 => 'Cotton', 8 => 'Silk', 9 => 'Wool'];
+
+        $this->assertSame(
+            'Cotton, Silk, Wool',
+            trim(strip_tags((string)$this->createRenderer($images, true)->render($texts)))
+        );
+        $this->assertSame(
+            'Silk, Wool',
+            trim(strip_tags((string)$this->createRenderer($images, false)->render($texts)))
+        );
+    }
+
+    /**
      * Creates the renderer.
      *
      * @param array $images
