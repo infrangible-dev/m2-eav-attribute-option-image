@@ -1,0 +1,14 @@
+{
+    "infrangible_eav_attribute_option_image": {
+        "column": {
+            "option_id": true,
+            "path": true,
+            "width": true,
+            "height": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "INFRANGIBLE_EAV_ATTR_OPT_IMAGE_OPT_ID_EAV_ATTR_OPT_OPT_ID": true
+        }
+    }
+}
