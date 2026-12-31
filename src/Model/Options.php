@@ -42,8 +42,8 @@ class Options
         $collection = $this->collectionFactory->create();
 
         $collection->setAttributeFilter($attributeId);
+        // also adds the texts of the admin, a filter by store view would sort by a second column with the same name
         $collection->setPositionOrder('asc', true);
-        $collection->setStoreFilter(0, false);
 
         $options = [];
 
