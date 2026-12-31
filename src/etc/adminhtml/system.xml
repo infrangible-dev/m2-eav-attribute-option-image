@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="infrangible_eavattributeoptionimage" translate="label" type="text" sortOrder="250" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Attribute Option Images</label>
+            <tab>infrangible</tab>
+            <resource>Infrangible_EavAttributeOptionImage::config_infrangible_eavattributeoptionimage</resource>
+            <group id="general" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <field id="display" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Display</label>
+                    <comment>For options with an image. Other options always show their text.</comment>
+                    <source_model>Infrangible\EavAttributeOptionImage\Model\Config\Source\Display</source_model>
+                </field>
+                <field id="maximum_height" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Maximum Height (Pixels)</label>
+                    <comment>Higher images are scaled down.</comment>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-1-1000</validate>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

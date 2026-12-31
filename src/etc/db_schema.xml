@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="infrangible_eav_attribute_option_image" resource="default" engine="innodb" comment="Images of Attribute Options">
+        <column xsi:type="int" name="option_id" unsigned="true" nullable="false" comment="Option ID"/>
+        <column xsi:type="varchar" name="path" nullable="false" length="255" comment="Path in the Media Directory"/>
+        <column xsi:type="smallint" name="width" unsigned="true" nullable="false" default="0" comment="Width"/>
+        <column xsi:type="smallint" name="height" unsigned="true" nullable="false" default="0" comment="Height"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="option_id"/>
+        </constraint>
+        <constraint xsi:type="foreign" referenceId="INFRANGIBLE_EAV_ATTR_OPT_IMAGE_OPT_ID_EAV_ATTR_OPT_OPT_ID" table="infrangible_eav_attribute_option_image" column="option_id" referenceTable="eav_attribute_option" referenceColumn="option_id" onDelete="CASCADE"/>
+    </table>
+</schema>

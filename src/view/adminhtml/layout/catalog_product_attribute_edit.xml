@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="attribute_edit_tabs">
+            <block class="Infrangible\EavAttributeOptionImage\Block\Adminhtml\Attribute\Edit\Tab" name="attribute_edit_tabs.option_images" as="option_images" template="Infrangible_EavAttributeOptionImage::attribute/edit/tab.phtml">
+                <arguments>
+                    <argument name="after" xsi:type="string">front</argument>
+                </arguments>
+            </block>
+            <action method="addTab">
+                <argument name="name" xsi:type="string">option_images</argument>
+                <argument name="block" xsi:type="string">option_images</argument>
+            </action>
+        </referenceBlock>
+    </body>
+</page>
