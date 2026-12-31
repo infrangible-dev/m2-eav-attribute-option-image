@@ -25,6 +25,7 @@ define([
     return $.widget('infrangible.optionImages', {
         options: {
             uploadUrl: '',
+            formKey: '',
             rowSelector: '[data-role=option]'
         },
 
@@ -53,7 +54,7 @@ define([
             }
 
             data.append('image', input.files[0]);
-            data.append('form_key', window.FORM_KEY);
+            data.append('form_key', this.options.formKey);
 
             this._showError(row, '');
 

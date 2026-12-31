@@ -16,7 +16,10 @@ use Magento\Framework\Escaper;
 
 $paths = $block->getPaths();
 $widget = [
-    'Infrangible_EavAttributeOptionImage/js/option-images' => ['uploadUrl' => $block->getUploadUrl()]
+    'Infrangible_EavAttributeOptionImage/js/option-images' => [
+        'uploadUrl' => $block->getUploadUrl(),
+        'formKey'   => $block->getFormKey()
+    ]
 ];
 ?>
 <fieldset class="admin__fieldset fieldset"
