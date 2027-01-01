@@ -2,7 +2,7 @@
     "name": "infrangible/m2-eav-attribute-option-image",
     "description": "Shows images for the options of product attributes, for example logos of brands or care symbols, on the product page.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "MIT",
     "keywords": [
         "Magento",

@@ -26,6 +26,17 @@ Stores > Configuration > Infrangible Solutions > Attribute Option Images, per st
 | General > Display                 | Image and Text |
 | General > Maximum Height (Pixels) | 40             |
 
+## Hyvä
+
+Hyvä themes are supported without another module.
+
+The styles are part of the styles of the theme, which have to be generated again after the installation:
+
+```bash
+bin/magento hyva:config:generate
+cd app/design/frontend/<Vendor>/<theme>/web/tailwind && npm run build
+```
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer
